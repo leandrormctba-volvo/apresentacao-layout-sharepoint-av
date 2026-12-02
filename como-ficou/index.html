@@ -22,7 +22,7 @@
   /* ---------- palco 16:9 ---------- */
   .palco { position:fixed; inset:0; overflow:hidden; }
   .deck { position:absolute; left:50%; top:50%; width:1920px; height:1080px; transform-origin:center; transform:translate(-50%,-50%); }
-  .slide { position:absolute; inset:0; padding:84px 110px 110px; display:flex; flex-direction:column; gap:22px;
+  .slide { position:absolute; inset:0; padding:70px 110px 96px; display:flex; flex-direction:column; gap:22px;
     background:var(--bg); opacity:0; visibility:hidden; transition:opacity .6s ease, visibility .6s; overflow:hidden; }
   .slide.alt { background:var(--bg2); }
   .slide.ativo { opacity:1; visibility:visible; }
@@ -38,7 +38,7 @@
   .eyebrow { font-size:22px; font-weight:700; letter-spacing:4px; color:var(--teal-claro); }
   h1 { font-size:104px; font-weight:900; line-height:1.03; }
   h2 { font-size:54px; font-weight:800; line-height:1.1; }
-  .lead { font-size:30px; line-height:1.45; color:var(--soft); max-width:1300px; }
+  .lead { font-size:27px; line-height:1.45; color:var(--soft); max-width:1600px; }
   .filete { width:96px; height:6px; border-radius:6px; background:linear-gradient(90deg,var(--teal-claro),var(--laranja)); }
   .topo { display:flex; flex-direction:column; gap:12px; }
 
@@ -52,13 +52,13 @@
 
   /* ---------- área com computador + celular ---------- */
   .telas { flex:1; min-height:0; display:flex; align-items:center; justify-content:center; gap:60px; }
-  .pc { width:1240px; flex:none; }
+  .pc { width:980px; flex:none; }
   .pc .moldura { border-radius:18px; border:10px solid #1d2328; border-bottom-width:14px; background:#000; box-shadow:0 30px 60px rgba(0,0,0,.6); overflow:hidden; }
   .pc .pe { width:240px; height:26px; margin:0 auto; background:linear-gradient(180deg,#2a3137,#15191c); clip-path:polygon(12% 0,88% 0,100% 100%,0 100%); }
-  .cel { width:330px; flex:none; }
+  .cel { width:285px; flex:none; }
   .cel .moldura { border-radius:46px; border:12px solid #1d2328; background:#000; box-shadow:0 30px 60px rgba(0,0,0,.6); overflow:hidden; position:relative; }
   .cel .moldura::after { content:""; position:absolute; top:8px; left:50%; width:90px; height:22px; margin-left:-45px; border-radius:14px; background:#1d2328; z-index:3; }
-  .rotulo { margin-top:16px; text-align:center; font:700 20px "Montserrat"; color:var(--soft); letter-spacing:2px; }
+  .rotulo { margin-top:10px; text-align:center; font:700 20px "Montserrat"; color:var(--soft); letter-spacing:2px; }
   .rotulo b { color:var(--teal-claro); }
 
   /* tela "viva": página real dentro, em escala */
